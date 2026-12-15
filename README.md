@@ -8,4 +8,4 @@ Served at https://updates.omrizu.com/ by GitHub Pages.
   signature, channel, version and SHA-512 hash all check out, and only after the user agrees.
 - No analytics or tracking. Requests carry only the channel, build target and version.
 
-Current state: no update is offered (Omrizu 153.9.0.5 is the newest version).
+Current state: Omrizu 153.9.0.5 is offered the update to 153.9.0.6; 153.9.0.6 is the newest version (no update).
