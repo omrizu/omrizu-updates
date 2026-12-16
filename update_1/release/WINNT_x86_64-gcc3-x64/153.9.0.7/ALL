@@ -1,2 +1,2 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<updates></updates>
+<updates><update type="minor" displayVersion="153.9.0.8" appVersion="153.9.0.8" platformVersion="153.9.0" buildID="20261216024821" detailsURL="https://github.com/omrizu/omrizu-updates/releases/tag/153.9.0.8" actions="showURL" minSupportedOSVersion="10.0"><patch URL="https://github.com/omrizu/omrizu-updates/releases/download/153.9.0.8/omrizu-windows-x86_64-153.9.0.8.mar" hashFunction="SHA512" hashValue="856946230d5f461c51d49a55970fd3c206fcbddd8925e1357d174d2b2328ed22ba0756db56723f663d7671b2f815565e22739a49598cde2047a66d9b15ce775b" size="124918047" type="complete"></patch></update></updates>

@@ -8,4 +8,4 @@ Served at https://updates.omrizu.com/ by GitHub Pages.
   signature, channel, version and SHA-512 hash all check out, and only after the user agrees.
 - No analytics or tracking. Requests carry only the channel, build target and version.
 
-Current state: Omrizu 153.9.0.5 and 153.9.0.6 are offered the update to 153.9.0.7; 153.9.0.7 is the newest version (no update).
+Current state: Omrizu 153.9.0.5, 153.9.0.6 and 153.9.0.7 are offered the update to 153.9.0.8; 153.9.0.8 is the newest version (no update). Linux .deb users: see linux/ (signed APT repository).
