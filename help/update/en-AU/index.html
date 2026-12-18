@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Omrizu update help</title>
+<style>
+  :root { color-scheme: light dark; --fg: #13202b; --bg: #f4f6f9; --muted: #4a5866; --line: #c2d4e2; --code: #e7eef4; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #d5dfe8; --bg: #14181d; --muted: #a3afba; --line: #414c56; --code: #1b2127; } }
+  body { margin: 0 auto; max-width: 52rem; padding: 2rem 1.25rem 4rem; font: 16px/1.55 system-ui, sans-serif; color: var(--fg); background: var(--bg); }
+  h1 { font-size: 1.6rem; } h2 { font-size: 1.25rem; margin-top: 2.2rem; border-top: 1px solid var(--line); padding-top: 1.3rem; }
+  code { font: 14px/1.45 ui-monospace, monospace; background: var(--code); border-radius: 4px; padding: 0 .25rem; }
+  nav a { margin-inline-end: 1rem; } .muted { color: var(--muted); } a { color: inherit; }
+  .warn { border-inline-start: 4px solid var(--line); padding-inline-start: .9rem; }
+</style>
+</head>
+<body>
+<nav aria-label="Language / Bahasa"><a href="../en-US/">English (US)</a><a href="../en-GB/">English (UK)</a><a href="../en-AU/">English (Australia)</a><a href="../id/" lang="id">Bahasa Indonesia</a></nav>
+<h1>Omrizu could not install an update by itself</h1>
+<p>Omrizu found a newer version but could not install it on its own. Your bookmarks, settings and other saved information are not affected. This page explains why, and how to update safely.</p>
+
+<h2>Why this happens</h2>
+<ul>
+<li><strong>Windows:</strong> Omrizu is installed in <code>C:\Program Files\Omrizu</code>, which only administrators can change. Windows asks for permission when you choose <em>Restart to update</em>. If that request was declined, or your account cannot approve it, the update was not installed.</li>
+<li><strong>macOS:</strong> your account cannot change the Omrizu app, for example because another account copied it into the Applications folder.</li>
+<li><strong>Linux:</strong> the <code>.deb</code> edition is updated by the system package manager, not by Omrizu itself. The <code>.tar.xz</code> edition must be in a folder your account can change.</li>
+</ul>
+
+<h2>Windows: the permission request</h2>
+<p>Omrizu asks Windows for permission <strong>only after you choose <em>Restart to update</em></strong> in Omrizu. Before you approve it, select <em>Show more details</em> and check that the request shows:</p>
+<ul>
+<li>Program: <code>updater.exe</code></li>
+<li>Location: <code>C:\Program Files\Omrizu\updater.exe</code></li>
+<li>Publisher: <strong>Unknown</strong>. Omrizu's Windows programs are not yet code-signed, so Windows cannot show a publisher name.</li>
+</ul>
+<p class="warn">Because Windows cannot confirm the publisher, do <strong>not</strong> approve a request that appears at any other time, names a different program or location, or that you did not expect. If you are unsure, choose <em>No</em>: nothing is changed, and you can update later or install the new version yourself (below).</p>
+<p>With a standard (non-administrator) Windows account, Windows asks for an administrator's password. If no administrator is available, choose <em>No</em> and ask an administrator to update Omrizu later.</p>
+
+<h2>Updating on macOS and Linux</h2>
+<ul>
+<li><strong>macOS:</strong> open Omrizu from the account that installed it and update there, or install Omrizu in a folder your account owns.</li>
+<li><strong>Linux .deb:</strong> run <code>sudo apt update &amp;&amp; sudo apt upgrade</code>.</li>
+<li><strong>Linux .tar.xz:</strong> move the Omrizu folder somewhere your account can change, or replace it with the new version.</li>
+</ul>
+
+<h2>Installing the new version yourself</h2>
+<p>Install the current version over your existing installation, using the installer or package from the official Omrizu download page. Your profile is kept. Download Omrizu only from official Omrizu sources.</p>
+
+<h2>What every update checks</h2>
+<p>Every update is signed with Omrizu's offline signing key and verified before anything is changed. Updates for a different edition, or for an older version, are refused. Omrizu downloads an update only after you agree, and installs it only when you choose to restart.</p>
+
+<p class="muted">This page has no scripts, cookies, analytics or external resources. It is hosted on GitHub Pages; GitHub sees your IP address, as any web server would.</p>
+</body>
+</html>

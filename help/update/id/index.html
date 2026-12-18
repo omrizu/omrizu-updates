@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; img-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Bantuan pembaruan Omrizu</title>
+<style>
+  :root { color-scheme: light dark; --fg: #13202b; --bg: #f4f6f9; --muted: #4a5866; --line: #c2d4e2; --code: #e7eef4; }
+  @media (prefers-color-scheme: dark) { :root { --fg: #d5dfe8; --bg: #14181d; --muted: #a3afba; --line: #414c56; --code: #1b2127; } }
+  body { margin: 0 auto; max-width: 52rem; padding: 2rem 1.25rem 4rem; font: 16px/1.55 system-ui, sans-serif; color: var(--fg); background: var(--bg); }
+  h1 { font-size: 1.6rem; } h2 { font-size: 1.25rem; margin-top: 2.2rem; border-top: 1px solid var(--line); padding-top: 1.3rem; }
+  code { font: 14px/1.45 ui-monospace, monospace; background: var(--code); border-radius: 4px; padding: 0 .25rem; }
+  nav a { margin-inline-end: 1rem; } .muted { color: var(--muted); } a { color: inherit; }
+  .warn { border-inline-start: 4px solid var(--line); padding-inline-start: .9rem; }
+</style>
+</head>
+<body>
+<nav aria-label="Language / Bahasa"><a href="../en-US/">English (US)</a><a href="../en-GB/">English (UK)</a><a href="../en-AU/">English (Australia)</a><a href="../id/" lang="id">Bahasa Indonesia</a></nav>
+<h1>Omrizu tidak dapat memasang pembaruan sendiri</h1>
+<p>Omrizu menemukan versi yang lebih baru tetapi tidak dapat memasangnya sendiri. Markah, pengaturan, dan informasi tersimpan lainnya tidak terpengaruh. Halaman ini menjelaskan penyebabnya dan cara memperbarui dengan aman.</p>
+
+<h2>Mengapa ini terjadi</h2>
+<ul>
+<li><strong>Windows:</strong> Omrizu dipasang di <code>C:\Program Files\Omrizu</code>, yang hanya dapat diubah oleh administrator. Windows meminta izin saat Anda memilih <em>Mulai ulang untuk memperbarui</em>. Jika permintaan itu ditolak, atau akun Anda tidak dapat menyetujuinya, pembaruan tidak dipasang.</li>
+<li><strong>macOS:</strong> akun Anda tidak dapat mengubah aplikasi Omrizu, misalnya karena akun lain yang menyalinnya ke folder Aplikasi.</li>
+<li><strong>Linux:</strong> edisi <code>.deb</code> diperbarui oleh pengelola paket sistem, bukan oleh Omrizu sendiri. Edisi <code>.tar.xz</code> harus berada di folder yang dapat diubah oleh akun Anda.</li>
+</ul>
+
+<h2>Windows: permintaan izin</h2>
+<p>Omrizu meminta izin kepada Windows <strong>hanya setelah Anda memilih <em>Mulai ulang untuk memperbarui</em></strong> di Omrizu. Sebelum menyetujuinya, pilih <em>Tampilkan detail lainnya</em> dan pastikan permintaan itu menunjukkan:</p>
+<ul>
+<li>Program: <code>updater.exe</code></li>
+<li>Lokasi: <code>C:\Program Files\Omrizu\updater.exe</code></li>
+<li>Penerbit: <strong>Tidak dikenal</strong>. Program Windows Omrizu belum ditandatangani dengan sertifikat kode, sehingga Windows tidak dapat menampilkan nama penerbit.</li>
+</ul>
+<p class="warn">Karena Windows tidak dapat memastikan penerbitnya, <strong>jangan</strong> setujui permintaan yang muncul pada waktu lain, menyebut program atau lokasi yang berbeda, atau yang tidak Anda duga. Jika ragu, pilih <em>Tidak</em>: tidak ada yang diubah, dan Anda dapat memperbarui nanti atau memasang versi baru sendiri (lihat di bawah).</p>
+<p>Dengan akun Windows standar (bukan administrator), Windows meminta kata sandi administrator. Jika tidak ada administrator, pilih <em>Tidak</em> dan minta administrator memperbarui Omrizu nanti.</p>
+
+<h2>Memperbarui di macOS dan Linux</h2>
+<ul>
+<li><strong>macOS:</strong> buka Omrizu dari akun yang memasangnya dan perbarui di sana, atau pasang Omrizu di folder milik akun Anda.</li>
+<li><strong>Linux .deb:</strong> jalankan <code>sudo apt update &amp;&amp; sudo apt upgrade</code>.</li>
+<li><strong>Linux .tar.xz:</strong> pindahkan folder Omrizu ke tempat yang dapat diubah oleh akun Anda, atau ganti dengan versi baru.</li>
+</ul>
+
+<h2>Memasang versi baru sendiri</h2>
+<p>Pasang versi terbaru di atas instalasi yang ada, menggunakan penginstal atau paket dari halaman unduhan resmi Omrizu. Profil Anda tetap tersimpan. Unduh Omrizu hanya dari sumber resmi Omrizu.</p>
+
+<h2>Yang diperiksa pada setiap pembaruan</h2>
+<p>Setiap pembaruan ditandatangani dengan kunci penandatanganan luring Omrizu dan diverifikasi sebelum ada yang diubah. Pembaruan untuk edisi lain, atau untuk versi yang lebih lama, ditolak. Omrizu mengunduh pembaruan hanya setelah Anda setuju, dan memasangnya hanya saat Anda memilih untuk memulai ulang.</p>
+
+<p class="muted">Halaman ini tidak memuat skrip, kuki, analitik, atau sumber daya eksternal. Halaman ini dihosting di GitHub Pages; GitHub melihat alamat IP Anda, seperti server web mana pun.</p>
+</body>
+</html>
