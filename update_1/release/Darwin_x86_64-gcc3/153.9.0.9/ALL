@@ -1,2 +1,2 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<updates></updates>
+<updates><update type="minor" displayVersion="153.9.0.11" appVersion="153.9.0.11" platformVersion="153.9.0" buildID="20261221235437" detailsURL="https://github.com/omrizu/omrizu-updates/releases/tag/153.9.0.11" actions="showURL" minSupportedOSVersion="19.0.0"><patch URL="https://github.com/omrizu/omrizu-updates/releases/download/update-packages/omrizu-macos-153.9.0.11.mar" hashFunction="SHA512" hashValue="d0035ff1f07d1dc8db2a6f1e7fdd52ca9942d35970c916fdc4dcdbaab410adefd4f4f9437638b003f487d9896b7cbf31faeddd5be927348dfcdacadff83bd42d" size="90096511" type="complete"></patch></update></updates>
