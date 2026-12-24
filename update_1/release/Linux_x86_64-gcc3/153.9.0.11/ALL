@@ -1,2 +1,2 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<updates></updates>
+<updates><update type="minor" displayVersion="153.9.0.12" appVersion="153.9.0.12" platformVersion="153.9.0" buildID="20261224004043" detailsURL="https://github.com/omrizu/omrizu-updates/releases/tag/153.9.0.12" actions="showURL" minSupportedInstructionSet="SSE2"><patch URL="https://github.com/omrizu/omrizu-updates/releases/download/update-packages/omrizu-linux-x86_64-153.9.0.12.mar" hashFunction="SHA512" hashValue="963cbd5188737b1d1f57e6de06521673de1215387afdea6aa3d4d5e6e367d0757884e0b7b683a69258152da407383f8215c36b0eedd6c0ec4b698375a5df7241" size="128896160" type="complete"></patch></update></updates>

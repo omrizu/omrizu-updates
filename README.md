@@ -8,4 +8,4 @@ Served at https://updates.omrizu.com/ by GitHub Pages.
   agrees, and only if its signature, channel and version check out (the browser itself checks the downloaded size).
 - No analytics or tracking. Requests carry only the channel, build target and version.
 
-Current state: Omrizu 153.9.0.5 to 153.9.0.10 are offered the update to 153.9.0.11; 153.9.0.11 is the newest version (no update). Update packages are served from the update-packages release. Linux .deb users: see linux/ (signed APT repository).
+Current state: Omrizu 153.9.0.5 to 153.9.0.11 are offered the update to 153.9.0.12; 153.9.0.12 is the newest version (no update). Update packages are served from the update-packages release. Linux .deb users: see linux/ (signed APT repository).
