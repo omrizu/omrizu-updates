@@ -1,9 +1,9 @@
 {
   "format": 1,
-  "versionCode": 4,
-  "versionName": "1.0-beta.4",
+  "versionCode": 5,
+  "versionName": "1.0-beta.5",
   "minSdk": 26,
-  "url": "https://github.com/omrizu/omrizu-updates/releases/download/android-1.0-beta.4/omrizu-android-arm64-1.0-beta.4.apk",
-  "size": 101094794,
-  "sha256": "9dc467c7e6bab895433759362fb5ad53723db3994e7289f8baecfccd0f184e58"
+  "url": "https://github.com/omrizu/omrizu-updates/releases/download/android-1.0-beta.5/omrizu-android-arm64-1.0-beta.5.apk",
+  "size": 101111178,
+  "sha256": "d6af943a3e315761eb31da2b11a90a1247f3bca8d8f12cbbd67a4f740492ad2f"
 }
