@@ -6,6 +6,10 @@ Served at https://updates.omrizu.com/ by GitHub Pages.
   upstream Tor Browser `update_responses` tool. Packages are published under Releases.
 - Every update package is a MAR file signed with the Omrizu release key. Omrizu installs a package only after the user
   agrees, and only if its signature, channel and version check out (the browser itself checks the downloaded size).
-- No analytics or tracking. Requests carry only the channel, build target and version.
+- `android/release.json`: the newest Omrizu for Android version, its download address, size and SHA-256. Keep this
+  folder when the desktop files are regenerated. Omrizu for Android checks the size, SHA-256 and signing certificate,
+  and Android asks the user before installing.
+- No analytics or tracking. Desktop requests carry only the channel, build target and version; Android requests carry
+  none of these.
 
 Current state: Omrizu 153.9.0.5 to 153.9.0.12 are offered the update to 153.9.0.13; 153.9.0.13 is the newest version (no update). Update packages are served from the update-packages release. Linux .deb users: see linux/ (signed APT repository).
